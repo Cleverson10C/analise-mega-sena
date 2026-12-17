@@ -5,7 +5,16 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto consulta a API da Mega-Sena e gera um arquivo CSV com os resultados dos últimos 5 anos, além de identificar os números mais sorteados.
+A **Análise de Resultados da Mega-Sena** é um exercício de tratamento de dados históricos que reúne concursos recentes e conta a frequência das dezenas sorteadas.
+
+### Como funciona na prática
+
+1. O script consulta uma fonte externa de resultados e filtra os concursos pela data, considerando aproximadamente os cinco anos anteriores à execução.
+2. O CSV contém o identificador, a data e as dezenas de cada concurso, além de um resumo com a quantidade de sorteios e as seis dezenas mais frequentes.
+
+### Como o projeto é construído
+
+A biblioteca Requests consulta a API e o `Counter` da biblioteca padrão calcula as frequências observadas.
 
 ## ✨ Funcionalidades
 
