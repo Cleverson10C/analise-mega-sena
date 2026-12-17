@@ -23,6 +23,16 @@ A biblioteca Requests consulta a API e o `Counter` da biblioteca padrão calcula
 - Gera o arquivo CSV `megasena_ultimos_5_anos.csv`.
 - Exibe os 6 números mais sorteados.
 
+## 🗂️ Estrutura do projeto
+
+```text
+analise-mega-sena/
+├── mega_sena.py                 # Consulta dos resultados, filtragem por data e contagem das dezenas
+├── megasena_ultimos_5_anos.csv  # Relatório CSV gerado pelo script
+├── requirements.txt             # Dependências da análise
+└── README.md                    # Documentação do projeto
+```
+
 ## 📦 Requisitos
 
 - Python 3.8 ou superior
